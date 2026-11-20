@@ -167,6 +167,8 @@ extension AccountProviderRuntime {
                 .boundedDollars(key: "budget", provider: provider, title: "Budget", limit: 100),
                 .boundedCount(key: "freeRequests", provider: provider, title: "Free Requests", limit: 50)
             ]
+        case .audn:
+            [] // Account connection only; no verified account-usage API is available yet.
         case .zai:
             [
                 .percent(key: "session", provider: provider, title: "Session")

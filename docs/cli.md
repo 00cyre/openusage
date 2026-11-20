@@ -12,7 +12,7 @@ openusage codex@1a2b3c4d   # one account, by its id
 
 - The argument is an account id (the `providers` key in the output) or a provider kind: `claude`,
   `codex`, `cursor`, `amp`, `antigravity`, `copilot`, `devin`, `grok`, `muse`, `ollama`, `opencode`,
-  `openrouter`, `zai`. Anything else is an error.
+  `openrouter`, `zai`, `audn`. Anything else is an error.
 - `--force` from 0.7.x is accepted and does nothing. The command says so on stderr.
 
 ## Install on `PATH`
@@ -112,3 +112,6 @@ account's right-click menu.
 - Antigravity `argonWeekly` is the Gemini 4 Argon weekly quota, absent when the account has none.
 - Charts, subtitles, badges, layout, and spend periods (such as OpenRouter's today, week, and month)
   aren't in the output.
+
+Audn accounts export an empty `resources` object: only the API connection is currently checked,
+so no balance, usage or subscription entitlement is inferred.

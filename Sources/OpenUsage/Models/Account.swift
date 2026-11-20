@@ -21,6 +21,7 @@ enum ProviderKind: String, Codable, CaseIterable, Sendable {
     case opencodeGo = "opencode"
     case openrouter
     case zai
+    case audn
 
     var displayName: String {
         switch self {
@@ -37,6 +38,7 @@ enum ProviderKind: String, Codable, CaseIterable, Sendable {
         case .opencodeGo: "OpenCode"
         case .openrouter: "OpenRouter"
         case .zai: "Z.ai"
+        case .audn: "Audn Platform"
         }
     }
 
@@ -64,6 +66,9 @@ enum ProviderKind: String, Codable, CaseIterable, Sendable {
                            .init(label: "Credits", url: URL(string: "https://openrouter.ai/settings/credits")!)]
         case .zai: [.init(label: "Usage Dashboard", url: URL(string: "https://z.ai/manage-apikey/coding-plan/personal/my-plan")!),
                     .init(label: "API Keys", url: URL(string: "https://z.ai/manage-apikey/apikey-list")!)]
+        case .audn: [.init(label: "Usage Dashboard", url: URL(string: "https://platform.audn.ai/usage")!),
+                     .init(label: "Billing", url: URL(string: "https://platform.audn.ai/billing")!),
+                     .init(label: "API Keys", url: URL(string: "https://platform.audn.ai/api-keys")!)]
         }
     }
 
@@ -74,6 +79,7 @@ enum ProviderKind: String, Codable, CaseIterable, Sendable {
         case .ollama: [.apiKey(keyPage: URL(string: "https://ollama.com/settings/keys")!)]
         case .openrouter: [.apiKey(keyPage: URL(string: "https://openrouter.ai/settings/management-keys")!)]
         case .zai: [.apiKey(keyPage: URL(string: "https://z.ai/manage-apikey/apikey-list")!)]
+        case .audn: [.apiKey(keyPage: URL(string: "https://platform.audn.ai/api-keys")!)]
         }
     }
 }

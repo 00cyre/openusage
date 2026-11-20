@@ -25,6 +25,7 @@ How each provider signs in and what its card shows.
 | Ollama | API key | Session, Weekly, Monthly, Extra Usage, Today, Yesterday, Last 30 Days, Requests |
 | OpenCode | Device code (OpenCode Console) | Session, Weekly, Monthly |
 | OpenRouter | Management API key, or a standard API key | Balance, Today, Yesterday, This Week, This Month, Prior 30 Days, Key Limit, Budget, Free Requests |
+| Audn Platform | API key | Account connection and dashboard links; no in-app usage metrics |
 | Z.ai | API key | Session, Weekly, Web Searches, Limit Resets |
 
 ## What you grant
@@ -226,6 +227,16 @@ The right-click menu adds a **Credits** link.
 - **Limit Resets** counts the banked Session and Weekly resets. Click the count to see them in one
   list, each titled Session Reset or Weekly Reset. **Use** spends the earliest of each kind.
 - The right-click menu adds an **API Keys** link.
+
+## Audn Platform
+
+Add an API key from [Audn Platform](https://platform.audn.ai/api-keys). OpenUsage checks the key
+against Audn’s model catalog without running inference. The account appears in Accounts with
+Usage Dashboard, Billing and API Keys links.
+
+This integration does not yet read balances, usage or subscription coverage. The model catalog
+does not establish the account’s plan, and advertised token prices are not treated as charges.
+Use Audn’s dashboard for those figures. OpenUsage does not import the key from OpenClaude or AudnCode.
 
 ## Errors
 

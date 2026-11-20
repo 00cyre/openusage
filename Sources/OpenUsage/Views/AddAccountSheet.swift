@@ -276,6 +276,11 @@ private struct APIKeyStep: View {
                 if let errorMessage = flow.errorMessage {
                     ErrorText(errorMessage)
                 }
+                if provider == .audn {
+                    Text("Adds your Audn account. Usage and billing figures remain on Audn’s dashboard.")
+                        .font(.footnote)
+                        .foregroundStyle(.secondary)
+                }
             }
         }
         .inlineGroupedForm()
